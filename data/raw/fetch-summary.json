@@ -1,12 +1,12 @@
 {
- "at": "2026-11-23T14:52:55+00:00",
+ "at": "2026-11-30T15:43:40+00:00",
  "results": {
-  "eu_annex2": "changed",
+  "eu_annex2": "unchanged",
   "uk_fsa": "changed",
   "us_fda_substances": "changed",
-  "ca_lists": "changed",
+  "ca_lists": "unchanged",
   "eu_specs": "unchanged",
-  "us_fr_revocations": "changed",
+  "us_fr_revocations": "unchanged",
   "anz_code": "unchanged"
  }
 }
