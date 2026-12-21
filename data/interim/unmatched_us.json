@@ -10102,24 +10102,6 @@
   ]
  },
  {
-  "name": "O-PHENYLPHENOL",
-  "cas": [
-   "90-43-7"
-  ],
-  "cfr": [
-   "175.105",
-   "176.210",
-   "177.1632",
-   "177.2600",
-   "178.1010"
-  ],
-  "status": "authorised",
-  "effects": [
-   "Antimicrobial agent",
-   "Surface-active agent"
-  ]
- },
- {
   "name": "PHENYL SALICYLATE",
   "cas": [
    "118-55-8"
@@ -10151,21 +10133,6 @@
   "cas": [],
   "cfr": [
    "182.20"
-  ],
-  "status": "authorised",
-  "effects": [
-   "Flavoring agent or adjuvant"
-  ]
- },
- {
-  "name": "ALPHA-PINENE",
-  "cas": [
-   "80-56-8"
-  ],
-  "cfr": [
-   "172.515",
-   "175.300",
-   "175.320"
   ],
   "status": "authorised",
   "effects": [
@@ -16007,22 +15974,6 @@
   "effects": []
  },
  {
-  "name": "PROPYL P-HYDROXYBENZOATE",
-  "cas": [
-   "94-13-3"
-  ],
-  "cfr": [
-   "172.515",
-   "181.23",
-   "184.1670"
-  ],
-  "status": "authorised",
-  "effects": [
-   "Antimicrobial agent",
-   "Flavoring agent or adjuvant"
-  ]
- },
- {
   "name": "THIODIPROPIONIC ACID",
   "cas": [
    "111-17-1"
@@ -16948,6 +16899,55 @@
   "status": "not_listed",
   "effects": [
    "Stabilizer or thickener"
+  ]
+ },
+ {
+  "name": "O-PHENYLPHENOL-NLFG",
+  "cas": [
+   "90-43-7"
+  ],
+  "cfr": [
+   "175.105",
+   "176.210",
+   "177.1632",
+   "177.2600",
+   "178.1010"
+  ],
+  "status": "delisted",
+  "effects": [
+   "Antimicrobial agent",
+   "Surface-active agent"
+  ]
+ },
+ {
+  "name": "ALPHA-PINENE-NLFG",
+  "cas": [
+   "80-56-8"
+  ],
+  "cfr": [
+   "172.515",
+   "175.300",
+   "175.320"
+  ],
+  "status": "authorised",
+  "effects": [
+   "Flavoring agent or adjuvant"
+  ]
+ },
+ {
+  "name": "PROPYL P-HYDROXYBENZOATE-NLFG",
+  "cas": [
+   "94-13-3"
+  ],
+  "cfr": [
+   "172.515",
+   "181.23",
+   "184.1670"
+  ],
+  "status": "authorised",
+  "effects": [
+   "Antimicrobial agent",
+   "Flavoring agent or adjuvant"
   ]
  }
 ]

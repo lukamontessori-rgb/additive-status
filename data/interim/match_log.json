@@ -1,17 +1,17 @@
 {
  "us": {
-  "unmatched": 3643,
+  "unmatched": 3644,
   "name": 188,
-  "excluded by review": 8,
+  "excluded by review": 7,
   "CAS": 14,
   "reviewed": 69,
   "alternative": 35,
   "Colour": 13
  },
  "ca": {
-  "name": 231,
+  "name": 230,
   "reviewed": 71,
-  "unmatched": 126,
+  "unmatched": 127,
   "own entry": 27
  },
  "revocations_applied": [
@@ -22,6 +22,7 @@
  ],
  "us_only_not_found_or_matched": [
   "CURDLAN",
-  "ORANGE B"
+  "ORANGE B",
+  "PROPYL P-HYDROXYBENZOATE"
  ]
 }
